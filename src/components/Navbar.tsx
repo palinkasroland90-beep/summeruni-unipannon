@@ -20,14 +20,24 @@ export const Navbar: React.FC<NavbarProps> = ({ onExploreProgramme }) => {
     <>
       {/* Top utility bar */}
       <div className="bg-[#00b0b9] text-[#0e394c] text-[11px] font-semibold tracking-wider py-2">
-        <div className="shell flex items-center justify-between">
+        <div className="shell flex items-center justify-between gap-4">
           <div className="flex items-center gap-2">
             <span className="inline-block w-2 h-2 rounded-full bg-[#0e394c]/30 animate-pulse"></span>
             <span>UNIVERSITY OF PANNONIA · SUMMER UNIVERSITY 2027 (19 JULY – 1 AUGUST)</span>
           </div>
-          <span className="hidden sm:inline-block text-[#0e394c]/80">
-            Veszprém & Lake Balaton, Hungary
-          </span>
+          <div className="hidden sm:flex items-center gap-4 text-[#0e394c]/85 flex-shrink-0">
+            <span>Veszprém & Lake Balaton, Hungary</span>
+            <span className="opacity-40" aria-hidden="true">|</span>
+            <a
+              href="https://uni-pannon.hu/en/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1 font-bold text-[#0e394c] hover:underline underline-offset-2 transition-colors"
+            >
+              <span>uni-pannon.hu</span>
+              <ArrowUpRight className="w-3.5 h-3.5" />
+            </a>
+          </div>
         </div>
       </div>
 
@@ -95,6 +105,16 @@ export const Navbar: React.FC<NavbarProps> = ({ onExploreProgramme }) => {
                   <span className="text-[#00b0b9]">→</span>
                 </a>
               ))}
+              <a
+                href="https://uni-pannon.hu/en/"
+                target="_blank"
+                rel="noopener noreferrer"
+                onClick={() => setMobileMenuOpen(false)}
+                className="py-2.5 text-[15px] font-medium text-[#285780] border-b border-slate-100 flex items-center justify-between"
+              >
+                <span>University of Pannonia (uni-pannon.hu)</span>
+                <ArrowUpRight className="w-4 h-4 text-[#00b0b9]" />
+              </a>
               <button
                 onClick={() => {
                   setMobileMenuOpen(false);
