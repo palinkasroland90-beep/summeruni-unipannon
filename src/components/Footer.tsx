@@ -24,7 +24,7 @@ export const Footer: React.FC = () => {
           </div>
 
           <a
-            href="https://uni-pannon.hu/en/"
+            href="https://uni-pannon.hu/"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#285780] hover:text-[#00b0b9] transition-colors"

@@ -29,7 +29,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onExploreProgramme }) => {
             <span>Veszprém & Lake Balaton, Hungary</span>
             <span className="opacity-40" aria-hidden="true">|</span>
             <a
-              href="https://uni-pannon.hu/en/"
+              href="https://uni-pannon.hu/"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-1 font-bold text-[#0e394c] hover:underline underline-offset-2 transition-colors"
@@ -106,7 +106,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onExploreProgramme }) => {
                 </a>
               ))}
               <a
-                href="https://uni-pannon.hu/en/"
+                href="https://uni-pannon.hu/"
                 target="_blank"
                 rel="noopener noreferrer"
                 onClick={() => setMobileMenuOpen(false)}
