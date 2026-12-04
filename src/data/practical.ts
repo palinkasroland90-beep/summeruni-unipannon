@@ -253,7 +253,7 @@ export const recommendedAccommodations: AccommodationOption[] = [
     location: 'Veszprém · University Campus',
     category: 'University Residence',
     description: 'The University of Pannonia’s modern campus residence and hotel (József Attila u. 34/2.), within easy walking distance of lecture halls.',
-    url: 'https://uni-pannon.hu',
+    url: 'https://kollegiumok.uni-pannon.hu/kollegiumok/veszprem/hotel-magister',
     approxPrice: 'Approx. HUF 14,000 / person / night'
   },
   {
